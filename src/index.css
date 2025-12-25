@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap');
+
+.HELLO {
+  display: flex;
+  font-family: 'Cinzel', fantasy;
+
+  font-size: clamp(1.1rem, 1.6vw, 1.6rem);
+  letter-spacing: 2px;
+  background: transparent;
+  column-gap: 100px;
+  justify-content: center;
+  margin-top: 50px;
+  gap: 50px;
+  padding: 20px;
+  font-weight:700 ;
+  color: #F4F1EC;
+  font-family: 'Cinzel', fantasy;
+
+  /* single clean border */
+  -webkit-text-stroke: 0.8px rgba(0, 0, 0, 0.65);
+
+  /* remove internal lines */
+  text-shadow: none;
+  letter-spacing: 1.5px;
+  position: relative;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+ 
+  z-index: 10;
+}
+.namb{
+ position: 0 100;
+}
+body {
+ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  min-height: 100vh;
+  height: auto;
+  overflow-y:auto;
+  
+}
+html {
+  scroll-behavior: smooth;
+}
+.HELLO h1:hover {
+  color: #679cd1;
+  text-shadow:
+    0 0 6px rgba(140, 140, 141, 0.6),
+    0 0 12px rgba(255, 255, 255, 0.4);
+}
+.home {
+  min-height: 50vh;
+  display: flex;                 /* ✅ REQUIRED */
+  justify-content: center;
+  align-items: center;
+  font-style: italic;
+}
+
+.homeContent {
+  max-width: 700px;
+  text-align: left;
+  transform: translateY(40px);
+  min-height: 100vh;
+}
+
+.homeHd {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-family: 'Playfair Display', serif;
+  color: #F8F6F2;
+}
+
+.pHd {
+  margin-top: 16px;
+  font-size: 1.1rem;
+  color: #E6E2DA;
+}
+
+/* Cursor animation */
+.typing::after,
+.typing-para::after {
+  content: "|";
+  margin-left: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+.particles-bg {
+  position: fixed;
+  inset: 0;
+  background: black;
+  z-index: -1;
+}
+
+
+canvas {
+  display: block;
+}
+.lab {
+  color: #56ace6;   /* light red */
+  font-size: 1rem;  /* medium size */
+  font-weight: 500;
+  align-items: center;
+  justify-content: center;
+}
+.lab1 {
+  color: #56ace6;   /* light red */
+  font-size: 1rem;  /* medium size */
+  font-weight: 500;
+  width: 260px;
+  padding: 6px 8px;
+  
+
+
+}
+/* Center the whole add section */
+.addContainer {
+  min-height: 30vh;              /* pushes content to vertical center */
+  display: flex;
+  justify-content: center;       /* horizontal center */
+  align-items: center; 
+  flex-direction: column;          /* vertical center */
+}
+
+/* Group label, input, counter */
+.inputGroup {
+  display: flex;
+  flex-direction:row;
+  gap: 10px;
+  align-items: center;     
+                  /* 👈 small distance between objects */
+}
+.about-box {
+  min-height: 120px;
+  width: 420px;        /* 👈 make it wider */
+  padding: 10px;
+  font-size: 1rem;
+  resize: vertical;
+  border-radius: 4px;
+}/* ================= FAMILY TREE ================= */
+
+/* ================= UPDATED FAMILY TREE STYLE ================= */
+
+.tree-container {
+  padding: 40px;
+  color: white;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+}
+
+.tree-title {
+  margin-bottom: 50px;
+  font-size: 2rem;
+  font-weight: 700;
+  text-shadow: 0px 0px 10px rgba(255,255,255,0.4);
+}
+
+/* Family Block */
+.family-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 60px auto;
+  position: relative;
+}
+
+/* Parents Side-by-side */
+.parents {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding-bottom: 15px;
+  position: relative;
+}
+
+/* LINE BETWEEN PARENTS */
+.parents::before {
+  content: "";
+  width: 70px;
+  height: 3px;
+  background: white;
+  position: absolute;
+  left: calc(50% - 35px);
+  bottom: -2px;
+  border-radius: 2px;
+}
+
+/* LINE DOWN TO CHILDREN */
+.vertical-line {
+  width: 3px;
+  height: 40px;
+  background: white;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* CHILDREN ROW */
+.children {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* PERSON CARD */
+.person-card {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 10px 15px;
+  width: 110px;
+  border-radius: 10px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: 0.3s;
+  font-size: 0.9rem;
+  position: relative;
+  text-align: center;
+}
+
+/* Person hover pop */
+.person-card:hover {
+  background: rgba(255,255,255,0.22);
+  transform: scale(1.05);
+}
+
+/* Profile Image */
+.person-card img {
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+/* Tooltip */
+.tooltip {
+  display: none;
+  position: absolute;
+  top: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  padding: 12px;
+  border-radius: 8px;
+  width: 220px;
+  text-align: left;
+  font-size: 0.85rem;
+  z-index: 999;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.person-card:hover .tooltip {
+  display: block;
+}
